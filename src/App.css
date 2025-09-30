@@ -4,3 +4,53 @@
   background-color: #d9afd9;
   background-image: linear-gradient(0deg, #bdbdbd 0%, #2e2e2e 100%);
 }
+
+.app {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+}
+
+.controls {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 10;
+  display: flex;
+  gap: 10px;
+}
+
+.controlsCamera {
+  position: absolute;
+  top: 60px;
+  left: 10px;
+  z-index: 10;
+  display: flex;
+  gap: 10px;
+}
+
+.controlsSecond {
+  position: absolute;
+  top: 110px;
+  left: 10px;
+  z-index: 10;
+  display: flex;
+  gap: 10px;
+}
+
+
+
+
+.controls button, .controlsSecond button, .controlsCamera button{
+  padding: 8px 12px;
+  background: #1e293b;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.controls button:hover , .controlsSecond button:hover, .controlsCamera button:hover{
+  background: #3b82f6;
+}
